@@ -2,6 +2,6 @@
 
 HR professional writing about HR and Egyptian labour law.
 
-📝 Blog: hrhorizons232.blogspot.com
-📬 Newsletter: The Recruiter's Desk on LinkedIn
+📝 Blog: hrhorizons232.blogspot.com  
+📬 Newsletter: The Recruiter's Desk on LinkedIn  
 🔎 Interested in recruiting, hiring, and how AI can help HR teams.
